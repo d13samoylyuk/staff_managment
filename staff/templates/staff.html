@@ -1,0 +1,21 @@
+{% extends "master.html" %}
+
+{% block title %}
+    Staff List
+{% endblock %}
+
+{% block content %}
+    <h1>
+        Staff List
+    </h1>
+
+    <ul>
+        {% for unit in staff %}
+            <li>
+                <b><a href="unit-info/{{ unit.id }}">{{ unit.first_name }} {{ unit.last_name }}</a></b>
+            </li>
+        {% empty %}
+            <li>No Stuff Units in this DataBase</li>
+        {% endfor %}
+    </ul>
+{% endblock %}

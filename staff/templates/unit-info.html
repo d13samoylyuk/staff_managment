@@ -1,0 +1,26 @@
+{% extends "master.html" %}
+
+{% block title %}
+    Unit Info
+{% endblock %}
+
+
+{% block content %}
+    <h1>
+        {{ unit.first_name }} {{ unit.last_name }}
+    </h1>
+
+    <p>
+        <b>Birth Date:</b> {{ unit.birth_date }}
+    </p>
+    <p>
+        <b>Company:</b> {{ unit.company }}
+    </p>
+    <p>
+        <b>Onboarding:</b> {{ unit.onboarding }}
+    </p>
+    <br>
+    <p>
+        View <a href="/staff">Units List</a>
+    </p>
+{% endblock %}
