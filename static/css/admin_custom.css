@@ -1,0 +1,14 @@
+html:root {
+  --primary: #e6403b;
+  --secondary: #ff672b;
+  --accent: #ffffff;
+  --header-color: #ffffff;
+  --header-link-color: #fff;
+  --breadcrumbs-bg: #d87a00de;
+  --link-fg: #db5c08;
+  --button-bg: #eb7d00;
+}
+
+#site-name {
+  font-family: "Courier New", monospace;
+}
